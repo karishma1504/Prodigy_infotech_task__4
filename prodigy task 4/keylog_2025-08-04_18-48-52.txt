@@ -1,0 +1,18 @@
+2025-08-04 18:48:58,144: Key pressed: k
+2025-08-04 18:48:58,306: Key pressed: a
+2025-08-04 18:48:59,174: Key pressed: n
+2025-08-04 18:48:59,358: Key pressed: c
+2025-08-04 18:48:59,551: Key pressed: h
+2025-08-04 18:49:00,277: Key pressed: i
+2025-08-04 18:49:00,495: Special key pressed: Key.space
+2025-08-04 18:49:02,335: Key pressed: h
+2025-08-04 18:49:02,519: Key pressed: e
+2025-08-04 18:49:03,021: Key pressed: l
+2025-08-04 18:49:03,344: Key pressed: o
+2025-08-04 18:49:04,109: Special key pressed: Key.enter
+2025-08-04 18:49:05,678: Key pressed: h
+2025-08-04 18:49:05,928: Key pressed: e
+2025-08-04 18:49:06,327: Key pressed: y
+2025-08-04 18:49:06,517: Key pressed: y
+2025-08-04 18:49:07,246: Special key pressed: Key.enter
+2025-08-04 18:49:08,236: Special key pressed: Key.esc

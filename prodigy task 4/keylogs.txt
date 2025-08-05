@@ -1,0 +1,13 @@
+kanchi EnterhelloEnterhello EnterEnterEnterEnterEnterEnterEnterEnterheyyyyEnterEnterEnterShiftBackspace     1 2025-08-04 19:00:15,377: kanchi
+2025-08-04 19:00:18,982: w
+2025-08-04 19:00:21,059: hey
+2025-08-04 19:00:26,951: hows you
+hey[Key.enter]
+hey[Key.enter]
+hows[Key.space]you[Key.enter]
+ik[Key.enter]
+ik[Key.enter]
+nicrBackspaceeEnternicr[Key.backspace]e[Key.enter]
+nicr[Key.backspace]e[Key.enter]
+how r uEnterhow[Key.space]r[Key.space]u[Key.enter]
+p[Key.backspace]lin[Key.enter]
